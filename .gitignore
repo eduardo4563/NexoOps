@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+**/Data/
+**/node_modules/
+**/.npm-cache/
+*.user
+*.suo
+.vs/
