@@ -1,5 +1,9 @@
 # NexoOps — Centro operativo en tiempo real
 
+**[Ver demo](https://eduardodev1278.netlify.app/demo-nexoops)** (sin API, con datos de ejemplo)
+
+![Centro operativo de NexoOps con métricas en vivo, incidentes y actividad reciente](docs/captura.jpg)
+
 NexoOps es una aplicación full stack para supervisar procesos empresariales, telemetría, servicios críticos e incidentes desde un único centro de control.
 
 ## Qué demuestra
